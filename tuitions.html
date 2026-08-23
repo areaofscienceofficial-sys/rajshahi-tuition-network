@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>টিউশন সমূহ | Rajshahi Tuition Network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RTN</span>
+      <span class="brand-text">
+        <span class="name">Rajshahi Tuition Network</span>
+        <span class="tag">RUET · RMC · RU</span>
+      </span>
+    </a>
+    <nav class="links">
+      <a href="index.html">হোম</a>
+      <a href="tuitions.html">টিউশন সমূহ</a>
+      <a href="tutors.html">টিউটর তালিকা</a>
+      <a href="index.html#about">আমাদের সম্পর্কে</a>
+      <a href="contact.html">যোগাযোগ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary btn-sm"><span>টিউটর হতে চাই</span></a>
+      <button class="burger" aria-label="মেনু খুলুন">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <div class="eyebrow">নোটিশ বোর্ড</div>
+    <h1>সক্রিয় টিউশন সমূহ</h1>
+    <p>প্রতিদিন নতুন টিউশন যোগ হয়। শ্রেণি, এলাকা বা পছন্দের প্রতিষ্ঠান দিয়ে ফিল্টার করে খুঁজে নিন।</p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="filter-bar">
+      <input type="text" id="filter-search" placeholder="বিষয়, শ্রেণি বা এলাকা লিখুন...">
+      <select id="filter-class">
+        <option value="">সকল শ্রেণি</option>
+        <option>প্লে-২য় শ্রেণি</option>
+        <option>৩য় – ৯ম শ্রেণি</option>
+        <option>৫ম শ্রেণি (ইংরেজি ভার্সন)</option>
+        <option>৬ষ্ঠ শ্রেণি</option>
+        <option>৮ম শ্রেণি</option>
+        <option>৯ম শ্রেণি</option>
+        <option>SSC (নবম শ্রেণি)</option>
+        <option>SSC (দশম শ্রেণি)</option>
+        <option>HSC ১ম বর্ষ (বিজ্ঞান)</option>
+        <option>HSC ২য় বর্ষ (ব্যবসায় শিক্ষা)</option>
+      </select>
+      <select id="filter-area">
+        <option value="">সকল এলাকা</option>
+      </select>
+      <select id="filter-institution">
+        <option value="">সকল প্রতিষ্ঠান</option>
+        <option value="RUET">RUET</option>
+        <option value="RMC">RMC</option>
+        <option value="RU">RU</option>
+      </select>
+    </div>
+
+    <div class="tuition-grid" id="tuition-grid"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Rajshahi Tuition Network</h4>
+        <p style="max-width:36ch; font-size:.88rem;">রাজশাহীর বিশ্বস্ত টিউশন মিডিয়া। RUET, RMC ও RU-এর যাচাইকৃত শিক্ষার্থীদের মাধ্যমে বাসায় পড়ানোর সেবা।</p>
+      </div>
+      <div>
+        <h4>লিংক</h4>
+        <a href="index.html">হোম</a>
+        <a href="tuitions.html">টিউশন সমূহ</a>
+        <a href="tutors.html">টিউটর তালিকা</a>
+        <a href="contact.html">যোগাযোগ</a>
+      </div>
+       <div>
+        <h4>যোগাযোগ</h4>
+        <a href="tel:+8801614919249">📞 +880 1614919249</a>
+        <a href="https://wa.me/8801614919249" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a href="https://web.facebook.com/rajshahituitionnetwork">📍 ভদ্রা, রাজশাহী</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Rajshahi Tuition Network. All Rights Reserved.</span>
+
+    </div>
+  </div>
+</footer>
+
+<script src="js/data-tuitions.js"></script>
+<script src="js/data-tutors.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

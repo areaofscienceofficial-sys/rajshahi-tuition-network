@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>টিউটর তালিকা | Rajshahi Tuition Network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RTN</span>
+      <span class="brand-text">
+        <span class="name">Rajshahi Tuition Network</span>
+        <span class="tag">RUET · RMC · RU</span>
+      </span>
+    </a>
+    <nav class="links">
+      <a href="index.html">হোম</a>
+      <a href="tuitions.html">টিউশন সমূহ</a>
+      <a href="tutors.html">টিউটর তালিকা</a>
+      <a href="index.html#about">আমাদের সম্পর্কে</a>
+      <a href="contact.html">যোগাযোগ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary btn-sm"><span>টিউটর হতে চাই</span></a>
+      <button class="burger" aria-label="মেনু খুলুন">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <div class="eyebrow">টিউটর প্যানেল</div>
+    <h1>আমাদের যাচাইকৃত টিউটরগণ</h1>
+    <p>RUET, রাজশাহী মেডিকেল কলেজ ও রাজশাহী বিশ্ববিদ্যালয়ের শিক্ষার্থীরা — গোপনীয়তার স্বার্থে যোগাযোগের জন্য টিউটর আইডি ব্যবহার করে আমাদের সাথে যোগাযোগ করুন।</p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="filter-bar">
+      <select id="filter-tutor-institution">
+        <option value="">সকল প্রতিষ্ঠান</option>
+        <option value="RUET">RUET</option>
+        <option value="RMC">RMC</option>
+        <option value="RU">RU</option>
+      </select>
+      <select id="filter-tutor-subject">
+        <option value="">সকল বিষয়</option>
+      </select>
+    </div>
+
+    <div class="tutor-grid" id="tutor-grid"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Rajshahi Tuition Network</h4>
+        <p style="max-width:36ch; font-size:.88rem;">রাজশাহীর বিশ্বস্ত টিউশন মিডিয়া। RUET, RMC ও RU-এর যাচাইকৃত শিক্ষার্থীদের মাধ্যমে বাসায় পড়ানোর সেবা।</p>
+      </div>
+      <div>
+        <h4>লিংক</h4>
+        <a href="index.html">হোম</a>
+        <a href="tuitions.html">টিউশন সমূহ</a>
+        <a href="tutors.html">টিউটর তালিকা</a>
+        <a href="contact.html">যোগাযোগ</a>
+      </div>
+      <div>
+        <h4>যোগাযোগ</h4>
+        <a href="tel:+8801614919249">📞 +880 1614919249</a>
+        <a href="https://wa.me/8801614919249" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a href="https://web.facebook.com/rajshahituitionnetwork">📍 ভদ্রা, রাজশাহী</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Rajshahi Tuition Network. All Rights Reserved.</span>
+
+    </div>
+  </div>
+</footer>
+
+<script src="js/data-tuitions.js"></script>
+<script src="js/data-tutors.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
